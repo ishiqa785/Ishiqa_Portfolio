@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ishiqa Patel — Portfolio</title>
+  <style>
+    :root{
+      --accent:#2563eb;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f3f7ff;
+      --maxw:980px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%;}
+    body{
+      margin:0;
+      background: linear-gradient(180deg, var(--bg), #eef6ff 60%);
+      color:#0f172a;
+      -webkit-font-smoothing:antialiased;
+      line-height:1.5;
+      display:flex;
+      justify-content:center;
+      padding:40px 20px;
+    }
+    .container{
+      width:100%;
+      max-width:var(--maxw);
+    }
+    header{
+      display:flex;
+      align-items:center;
+      gap:18px;
+      margin-bottom:26px;
+    }
+    .avatar{
+      width:88px;
+      height:88px;
+      border-radius:12px;
+      background:linear-gradient(135deg,var(--accent),#9333ea);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:700;
+      font-size:28px;
+      box-shadow:0 6px 18px rgba(37,99,235,0.12);
+    }
+    h1{margin:0;font-size:22px;}
+    p.lead{margin:6px 0 0;color:var(--muted);}
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr 340px;
+      gap:22px;
+      align-items:start;
+    }
+
+    /* main card styles */
+    .card{
+      background:var(--card);
+      border-radius:12px;
+      padding:20px;
+      box-shadow:0 6px 18px rgba(15,23,42,0.06);
+    }
+    .section-title{
+      font-weight:700;
+      color:#0b1220;
+      margin:0 0 12px;
+      display:flex;
+      align-items:center;
+      gap:10px;
+      font-size:15px;
+    }
+    .muted{color:var(--muted);font-size:14px;}
+    .skills {display:flex;flex-wrap:wrap;gap:8px;}
+    .chip{
+      background:#f1f5f9;padding:8px 10px;border-radius:999px;font-size:13px;color:#0b1220;
+      border:1px solid rgba(11,18,32,0.04);
+    }
+
+    .project{
+      display:block;
+      padding:14px;
+      border-radius:8px;
+      border:1px solid rgba(11,18,32,0.04);
+      background:linear-gradient(180deg,#fff,#fbfdff);
+      margin-bottom:12px;
+      text-decoration:none;
+      color:inherit;
+    }
+    .project h3{margin:0;font-size:15px;}
+    .project p{margin:6px 0 0;color:var(--muted);font-size:14px;}
+    .project .meta{margin-top:8px;color:var(--muted);font-size:13px;}
+
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px;}
+    a.cta{
+      display:inline-block;
+      margin-top:10px;
+      padding:10px 14px;
+      background:var(--accent);
+      color:white;border-radius:8px;text-decoration:none;font-weight:600;
+      box-shadow:0 6px 16px rgba(37,99,235,0.14);
+    }
+
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr;}
+      header{gap:12px;}
+      .avatar{width:68px;height:68px;font-size:22px}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <!-- HEADER -->
+    <header>
+      <div class="avatar">IP</div>
+      <div>
+        <h1>Ishiqa Patel</h1>
+        <p class="lead">B.Tech (AI & ML) — ML/NLP enthusiast • Building multimodal and web-enabled ML solutions</p>
+        <p class="muted" style="margin:6px 0 0">
+          Bengaluru • ishiqas26@gmail.com • +91 8260561667 • 
+          <a href="https://www.linkedin.com/in/ishiqa-patel-101504337" target="_blank">LinkedIn</a>
+        </p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- LEFT MAIN CONTENT -->
+      <main>
+        <!-- ABOUT -->
+        <div class="card">
+          <div class="section-title">About</div>
+          <p class="muted">
+            I am an undergraduate in Artificial Intelligence & Machine Learning at Ramaiah University (CGPA: 7.6).
+            I enjoy developing intelligent systems using NLP, Deep Learning, and hands-on ML pipelines.
+            My focus is on building practical, user-centric solutions and learning full-stack development
+            to deploy ML projects end-to-end.
+          </p>
+        </div>
+
+        <div style="height:14px"></div>
+
+        <!-- HIGHLIGHTED PROJECTS -->
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div class="section-title">Highlighted Projects</div>
+            <div class="muted">Selected work</div>
+          </div>
+
+          <!-- PROJECT 1 -->
+          <a class="project" href="https://docs.google.com/presentation/d/14S-USDKBrn63J1OVfLeKiMiF69TC1-Ho/edit" target="_blank">
+            <h3>Digital Dignity Monitor (Multimodal Cyberbullying Detection)</h3>
+            <p>Multimodal AI system analyzing text, images, and emojis using NLP, CNNs, and Emoji2Vec embeddings to identify cyberbullying patterns.</p>
+            <div class="meta">Role: Pipeline design, model development • Ongoing (2025)</div>
+          </a>
+
+          <!-- PROJECT 2 -->
+          <a class="project" href="https://docs.google.com/presentation/d/1BYxAIgSZvqOdkFqpS0DxMGJ999OBkkXO/edit" target="_blank">
+            <h3>NLP-Based Sentiment Analysis for Brand Insights</h3>
+            <p>End-to-end ML pipeline using TF-IDF, Logistic Regression, and SVM to analyze product reviews and generate brand sentiment insights.</p>
+            <div class="meta">Role: Preprocessing, ML modeling, visualization • Jan 2025</div>
+          </a>
+
+          <!-- PROJECT 3 -->
+          <div class="project" style="cursor:default">
+            <h3>Full-Stack & ML Coursework Projects</h3>
+            <p>Continuous training in React, Java, SQL, and multiple ML experiments using Scikit-learn & TensorFlow.</p>
+            <div class="meta">Role: Developer • 2024–2025</div>
+          </div>
+        </div>
+      </main>
+
+      <!-- RIGHT SIDEBAR -->
+      <aside>
+
+        <!-- SKILLS -->
+        <div class="card">
+          <div class="section-title">Skills</div>
+          <div class="skills" style="margin-top:12px;">
+            <span class="chip">Python</span>
+            <span class="chip">Java</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Machine Learning</span>
+            <span class="chip">Deep Learning</span>
+            <span class="chip">NLP</span>
+            <span class="chip">Data Preprocessing</span>
+            <span class="chip">Model Evaluation</span>
+            <span class="chip">TensorFlow</span>
+            <span class="chip">Scikit-learn</span>
+            <span class="chip">Jupyter Notebook</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">Power BI</span>
+            <span class="chip">React.js (learning)</span>
+            <span class="chip">Full-Stack Development (in training)</span>
+          </div>
+        </div>
+
+        <div style="height:14px"></div>
+
+        <!-- EDUCATION -->
+        <div class="card">
+          <div class="section-title">Education</div>
+          <p class="muted">
+            B.Tech — Artificial Intelligence & Machine Learning<br>
+            Ramaiah University of Applied Sciences (2022–2026)<br>
+            CGPA: 7.6<br>
+            Coursework: ML, DL, NLP, DSA, DBMS, Computer Vision, Data Mining, CNN, Operating Systems, Computer Networks.
+          </p>
+        </div>
+
+        <div style="height:14px"></div>
+
+        <!-- CERTIFICATIONS -->
+        <div class="card">
+          <div class="section-title">Certifications</div>
+          <p class="muted">
+            Java Full Stack Development — Spiders, Bangalore (Ongoing).  
+            Focus: Front-end, Back-end, Database Integration & DevOps.
+          </p>
+        </div>
+
+        <div style="height:14px"></div>
+
+        <!-- CONTACT -->
+        <div class="card" style="text-align:center">
+          <div class="section-title">Contact</div>
+          <p class="muted">
+            Bengaluru, Karnataka<br>
+            ishiqas26@gmail.com<br>
+            +91 8260561667
+          </p>
+          <a class="cta" href="mailto:ishiqas26@gmail.com">Email Me</a>
+        </div>
+
+      </aside>
+    </div>
+
+    <footer>
+      Built by Ishiqa Patel — aspiring ML engineer with a focus on ethical AI and user-centric design.
+    </footer>
+  </div>
+</body>
+</html>
+
+</body>
+</html>
